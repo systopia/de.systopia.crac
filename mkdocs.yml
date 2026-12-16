@@ -1,0 +1,27 @@
+site_name: Concurrent Resource Access Control
+site_description: Will issue warnings when multiple users are about to edit or access the same resource.
+site_author: SYSTOPIA
+repo_url: https://github.com/systopia/de.systopia.crac
+
+theme:
+  name: material
+
+nav:
+  - Introduction: index.md
+
+markdown_extensions:
+  - attr_list
+  - admonition
+  - def_list
+  - codehilite
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.tilde
+  - pymdownx.betterem
+  - pymdownx.mark
+
+plugins:
+  - search:
+      lang: en
